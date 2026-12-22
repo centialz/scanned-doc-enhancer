@@ -1,0 +1,8 @@
+# Libraries this application uses. Versions match the existing virtual environment.
+# Reinstall them with:
+#   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+numpy==2.5.5
+opencv-python==5.1.0.95
+pillow==13.0.0
+pymupdf==2.3

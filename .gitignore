@@ -1,0 +1,38 @@
+# Virtual environment. Installed libraries stay on this computer only.
+.venv/
+
+# Bytecode Python writes when it imports a module.
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches from test and type-check tools.
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Files created if the package is built or installed for distribution.
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Local secrets and machine-specific settings.
+.env
+.env.*
+
+# Temporary and generated files from later processing steps.
+tmp/
+temp/
+output/
+*.tmp
+
+# Windows junk files.
+Thumbs.db
+Desktop.ini
+
+# Editor settings that are personal to one machine.
+.idea/
+.vscode/
