@@ -8,4 +8,4 @@ folder named main that might exist elsewhere on the computer.
 from .main import main
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
