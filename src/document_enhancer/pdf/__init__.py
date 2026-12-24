@@ -21,6 +21,7 @@ from .errors import (
     PdfNotFoundError,
     PdfStorageError,
 )
+from .export import PdfExportError, export_images_to_pdf
 from .reader import OpenedPdf, open_pdf
 from .render import (
     DEFAULT_DPI,
@@ -38,11 +39,13 @@ __all__ = [
     "InvalidPdfError",
     "OpenedPdf",
     "PdfError",
+    "PdfExportError",
     "PdfNotFoundError",
     "PdfStorageError",
     "RenderedDocument",
     "RenderedPage",
     "default_output_directory",
+    "export_images_to_pdf",
     "open_pdf",
     "render_pdf",
     "render_pdf_file",
